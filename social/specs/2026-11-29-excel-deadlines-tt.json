@@ -1,0 +1,9 @@
+{"out":"queue/2026-11-29-excel-deadlines-tt","size":"story","slides":[
+{"t":"ntext","color":"#1f6f5c","size":44,"h":"5 Excel tricks\nto track every\ndeadline at work\nbefore Monday."},
+{"t":"tip","h":"=TODAY() in one cell.","b":"Every date check in the sheet uses it, so the tracker is right every morning without you touching it."},
+{"t":"tip","h":"Days left, worked out.","b":"=C2-TODAY() gives the days to each deadline. Sort by it and the urgent ones come to the top."},
+{"t":"tip","h":"NETWORKDAYS for real days.","b":"=NETWORKDAYS(TODAY(),C2) counts working days only, so weekends don't fool you."},
+{"t":"tip","h":"Colour the overdue.","b":"Home, Conditional Formatting, Highlight Cells, Less Than, =TODAY(). Anything late turns red."},
+{"t":"tip","h":"WORKDAY for the next one.","b":"=WORKDAY(C2,5) gives the date five working days after a deadline. Handy for follow-ups."},
+{"t":"cta","bg":"night","h":"Or skip the tracker.\nKES 5.","b":"Tell Toso what you're tracking. Get the sheet finished in Excel, formulas and colours done.\nPay with M-Pesa. No card, no monthly bill."}
+]}

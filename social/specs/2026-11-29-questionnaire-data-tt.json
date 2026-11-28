@@ -1,0 +1,9 @@
+{"out":"queue/2026-11-29-questionnaire-data-tt","size":"story","slides":[
+{"t":"nchat","who":"Project Group","avatar":"#1f6f5c","day":"Today","top":320,"msgs":[{"me":false,"t":"All 120 questionnaires are back 🙌","time":"19:12"},{"me":false,"t":"Who's entering them into Excel? Analysis is due Friday.","time":"19:13"},{"me":true,"t":"120?? By hand?? 😭","time":"19:40"}]},
+{"t":"tip","h":"One row per respondent.","b":"Number every paper first, 001 to 120. That number goes in column A so you can always find the original."},
+{"t":"tip","h":"One column per question.","b":"Q1, Q2, Q3 across the top, in the same order as the paper. No merged cells, no blank columns."},
+{"t":"tip","h":"Code the answers.","b":"Yes = 1, No = 2, Strongly agree = 5. Write the codes on a second sheet so the whole group uses the same ones."},
+{"t":"tip","h":"Dropdowns stop typos.","b":"Data, Data Validation, List. Nobody can type 6 into a 1 to 5 question."},
+{"t":"tip","h":"Check with COUNTIF.","b":"=COUNTIF(B:B,1) for each answer. If the totals don't add up to 120, someone skipped a paper."},
+{"t":"cta","bg":"night","h":"Your data sheet\nin Excel. KES 5.","b":"Tell Toso your questions and codes. Get the entry sheet in Excel, columns and dropdowns set up.\nPay with M-Pesa. No card, no monthly bill."}
+]}
