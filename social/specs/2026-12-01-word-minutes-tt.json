@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-01-word-minutes-tt","size":"story","slides":[
+{"t":"ntext","color":"#1f4d3a","size":48,"h":"5 Word tricks\nfor the minutes\nthe boss wants\nby lunch."},
+{"t":"tip","h":"Start from a template.","b":"File, New, search \"minutes\". Date, attendees and agenda headings are already laid out."},
+{"t":"tip","h":"One heading per agenda item.","b":"Home, Heading 2. Then the Navigation Pane jumps you to any item."},
+{"t":"tip","h":"Action points in a table.","b":"Insert, Table, three columns: action, who, by when. It's the part people actually read."},
+{"t":"tip","h":"Ctrl + H for names.","b":"Find and Replace fixes a name or a title everywhere in one go."},
+{"t":"tip","h":"Send it as a PDF.","b":"File, Save As, PDF. Nobody edits the minutes by accident."},
+{"t":"cta","bg":"night","h":"Or skip the typing.\nKES 5.","b":"Paste your meeting notes into Toso. Get the minutes finished in Word, action points done.\nPay with M-Pesa. No card, no monthly bill."}
+]}
