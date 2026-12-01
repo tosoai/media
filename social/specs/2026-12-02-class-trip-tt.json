@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-02-class-trip-tt","size":"story","slides":[
+{"t":"nchat","who":"Class Rep","avatar":"#7a4b2e","day":"Today","top":320,"msgs":[{"me":false,"t":"Trip is Saturday. Bus leaves 6am 🚌","time":"19:04"},{"me":false,"t":"Whoever is keeping the money, send me the list of who has paid by tonight 📌","time":"19:05"},{"me":true,"t":"The list is 47 screenshots in my gallery 😭","time":"19:22"}]},
+{"t":"tip","h":"One row per person.","b":"Name, phone, amount, date, transaction code. Every payment gets a line, even part payments."},
+{"t":"tip","h":"A column for what's owed.","b":"=Fare-Paid in the next column. Anyone above 0 still owes you."},
+{"t":"tip","h":"SUM at the top.","b":"Collected, owed, number paid. The class rep only wants those three numbers."},
+{"t":"tip","h":"Filter the unpaid.","b":"Data, Filter, then show only Owed > 0. That's tonight's reminder list."},
+{"t":"tip","h":"Share it as a PDF.","b":"Nobody argues with a list everyone can see. Send the PDF to the group, keep the sheet."},
+{"t":"cta","bg":"night","h":"The money list, done.\nKES 5.","b":"Tell Toso who's paying and how much. Get the sheet in Excel, totals and owed worked out.\nPay with M-Pesa. No card, no monthly bill."}
+]}

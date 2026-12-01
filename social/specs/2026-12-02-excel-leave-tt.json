@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-02-excel-leave-tt","size":"story","slides":[
+{"t":"ntext","color":"#1f4d3a","size":48,"h":"5 Excel tricks\nfor the December\nleave roster\nthe boss wants\nby Friday."},
+{"t":"tip","h":"Names down, dates across.","b":"One row per person, one column per day from 1 to 31 December. You see the whole month at once."},
+{"t":"tip","h":"A dropdown, not typing.","b":"Data, Data Validation, List: L, O, H. Leave, off, holiday. No spelling wars."},
+{"t":"tip","h":"Colour it automatically.","b":"Conditional Formatting, Equal To \"L\". The gaps in cover jump out."},
+{"t":"tip","h":"Count who's in each day.","b":"=COUNTBLANK( ) under every date. If it drops below your minimum, someone moves."},
+{"t":"tip","h":"NETWORKDAYS for days used.","b":"=NETWORKDAYS(start, end, holidays) counts working days only, so 25 and 26 December don't eat leave."},
+{"t":"cta","bg":"night","h":"Or skip the roster.\nKES 5.","b":"Tell Toso who's on the team and who wants which days. Get the roster finished in Excel, colours and counts done.\nPay with M-Pesa. No card, no monthly bill."}
+]}
