@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-03-word-mail-merge-tt","size":"story","slides":[
+{"t":"ntext","color":"#24467a","size":48,"h":"5 Word tricks\nfor the 40\nyear-end letters\nthe boss wants\nout today."},
+{"t":"tip","h":"Names in Excel first.","b":"One row per person, one column per detail: name, title, amount. Headers in row 1."},
+{"t":"tip","h":"Mailings, Start Mail Merge.","b":"Pick Letters, then Select Recipients, Use an Existing List, and choose the sheet."},
+{"t":"tip","h":"Insert Merge Field.","b":"Put «Name» where the name goes. Word fills it in for every row."},
+{"t":"tip","h":"Preview Results.","b":"Click through a few letters before you print. Catch the blank rows and the typos now."},
+{"t":"tip","h":"Finish & Merge.","b":"Edit Individual Documents puts every letter in one file, ready to save as a PDF."},
+{"t":"cta","bg":"night","h":"Or skip the drafting.\nKES 5.","b":"Tell Toso what the letter is for. Get it written and finished in Word, ready to merge.\nPay with M-Pesa. No card, no monthly bill."}
+]}

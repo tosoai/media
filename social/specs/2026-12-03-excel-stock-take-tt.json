@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-03-excel-stock-take-tt","size":"story","slides":[
+{"t":"ntext","color":"#6b3a1f","size":48,"h":"5 Excel tricks\nfor the year-end\nstock take\nthat's due\nbefore the 31st."},
+{"t":"tip","h":"One row per item.","b":"Code, item, unit, unit cost. Same list as the system, same order as the shelves."},
+{"t":"tip","h":"Expected and counted, side by side.","b":"System figure in one column, what you counted in the next. Never type over the old number."},
+{"t":"tip","h":"=Counted-Expected for the gap.","b":"Negative is missing, positive is extra. Every line answers for itself."},
+{"t":"tip","h":"Colour anything not zero.","b":"Conditional Formatting, Not Equal To 0. The recount list makes itself."},
+{"t":"tip","h":"SUMPRODUCT for the value.","b":"=SUMPRODUCT(Counted, Unit cost) gives the stock value in one cell for the report."},
+{"t":"cta","bg":"night","h":"Or skip the sheet.\nKES 5.","b":"Tell Toso what you stock and how you count it. Get the stock take sheet in Excel, formulas and colours done.\nPay with M-Pesa. No card, no monthly bill."}
+]}
