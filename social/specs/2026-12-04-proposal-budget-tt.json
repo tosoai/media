@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-04-proposal-budget-tt","size":"story","slides":[
+{"t":"nnotes","day":"Today at 21:41","h":"Proposal due Monday 😭","items":["☑ Chapter One","☑ Chapter Two","☑ Chapter Three","☐ Budget","☐ Work plan","","Supervisor: no budget, no signature"]},
+{"t":"tip","h":"One row per cost.","b":"Printing, data, transport, binding. Item, quantity, unit cost, in that order."},
+{"t":"tip","h":"Let Excel do the totals.","b":"=Quantity*Unit cost on each row, SUM at the bottom. Change one price and the total follows."},
+{"t":"tip","h":"Add a contingency line.","b":"10% of the subtotal for what you forgot. Panels expect to see it."},
+{"t":"tip","h":"Work plan: months across.","b":"Tasks down the side, months along the top. Shade the cells for each task and that's your Gantt chart."},
+{"t":"tip","h":"Match the dates.","b":"Data collection in March in the budget means data collection in March in the work plan."},
+{"t":"cta","bg":"night","h":"Budget and work plan,\ndone. KES 5.","b":"Tell Toso your study and your timeline. Get the budget and work plan in Excel, totals worked out.\nPay with M-Pesa. No card, no monthly bill."}
+]}

@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-04-excel-print-tt","size":"story","slides":[
+{"t":"ntext","color":"#6b1f3a","size":48,"h":"5 Excel tricks\nso the sheet\nprints on\none page\nbefore the\n4pm meeting."},
+{"t":"tip","h":"Page Layout view.","b":"View, Page Layout. See where the pages break before you waste paper."},
+{"t":"tip","h":"Set the print area.","b":"Select the part that matters, then Page Layout, Print Area, Set. The rest stays on screen."},
+{"t":"tip","h":"One page wide.","b":"Page Layout, Width: 1 page, Height: Automatic. No more one lonely column on page 3."},
+{"t":"tip","h":"Print Titles.","b":"Rows to repeat at top: your header row. Every page gets the column names."},
+{"t":"tip","h":"Landscape and a footer.","b":"Landscape for wide sheets. Page number and date in the footer so nobody mixes up the copies."},
+{"t":"cta","bg":"night","h":"Or skip the sheet.\nKES 5.","b":"Tell Toso what the numbers are for. Get it finished in Excel, ready to print.\nPay with M-Pesa. No card, no monthly bill."}
+]}
