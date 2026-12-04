@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-05-excel-share-sheet-tt","size":"story","slides":[
+{"t":"ntext","color":"#24506b","size":48,"h":"5 Excel tricks\nbefore you send\nthe sheet to\nthe whole team\non Monday."},
+{"t":"tip","h":"Freeze the top row.","b":"View, Freeze Panes, Freeze Top Row. The column names stay put while everyone scrolls."},
+{"t":"tip","h":"Lock the formulas.","b":"Unlock the input cells (Format Cells, Protection), then Review, Protect Sheet. Nobody types over a total."},
+{"t":"tip","h":"Group the working columns.","b":"Select them, Data, Group. One click hides the workings, one click brings them back."},
+{"t":"tip","h":"Name the tabs.","b":"Double-click Sheet1 and call it what it is. Delete the empty tabs while you're there."},
+{"t":"tip","h":"Ctrl + Home on every tab.","b":"Click A1 on each tab before you save. The file opens at the top, not on row 4,000."},
+{"t":"cta","bg":"night","h":"Or skip the sheet.\nKES 5.","b":"Tell Toso what the team needs to track. Get it finished in Excel, ready to share.\nPay with M-Pesa. No card, no monthly bill."}
+]}

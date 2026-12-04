@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-05-word-edit-pdf-tt","size":"story","slides":[
+{"t":"ntext","color":"#7a3b12","size":48,"h":"The boss sent\na PDF and wants\nchanges by Monday.\n5 Word tricks."},
+{"t":"tip","h":"Open the PDF in Word.","b":"File, Open, pick the PDF. Word turns it into a document you can edit."},
+{"t":"tip","h":"Check the layout first.","b":"Tables and columns can shift. Fix those before you change a single word."},
+{"t":"tip","h":"Show the hidden marks.","b":"Ctrl + Shift + 8. Stray breaks and extra spaces show up, so you can delete them."},
+{"t":"tip","h":"Ctrl + H for repeat changes.","b":"Old date, old name, old figure: replace them all at once instead of hunting page by page."},
+{"t":"tip","h":"Save it as a PDF again.","b":"File, Save As, PDF. It goes back looking like the one the boss sent."},
+{"t":"cta","bg":"night","h":"Or skip the retyping.\nKES 5.","b":"Tell Toso what the document needs to say. Get it finished in Word or PDF, ready to send.\nPay with M-Pesa. No card, no monthly bill."}
+]}
