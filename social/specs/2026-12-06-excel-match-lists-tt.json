@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-06-excel-match-lists-tt","size":"story","slides":[
+{"t":"nchat","who":"Boss","avatar":"#7a4b2a","day":"Today","top":340,"msgs":[{"me":false,"t":"Who on the staff list still hasn't sent their December claim?","time":"08:41"},{"me":false,"t":"Names by 10 please.","time":"08:41"},{"me":true,"t":"The claims are in a different sheet 😩","time":"08:45"}]},
+{"t":"tip","h":"Same ID in both lists.","b":"Staff number or phone number, not names. Names get spelled two different ways."},
+{"t":"tip","h":"XLOOKUP across the sheets.","b":"=XLOOKUP(A2, Claims!A:A, Claims!C:C, \"Missing\") next to each name on the staff list."},
+{"t":"tip","h":"Filter for \"Missing\".","b":"Data, Filter, tick Missing. That's your list of who hasn't sent it."},
+{"t":"tip","h":"No XLOOKUP? VLOOKUP.","b":"=IFERROR(VLOOKUP(A2, Claims!A:C, 3, FALSE), \"Missing\") does the same in older Excel."},
+{"t":"tip","h":"Paste as values before sending.","b":"Copy, Paste Special, Values. The names stay put even when the other sheet isn't there."},
+{"t":"cta","bg":"night","h":"Or skip the formulas.\nKES 5.","b":"Tell Toso what you're matching. Get the sheet finished in Excel, lookups and filters done.\nPay with M-Pesa. No card, no monthly bill."}
+]}

@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-06-attendance-sheet-tt","size":"story","slides":[
+{"t":"nchat","who":"Unit Lecturer","avatar":"#3f6b5a","day":"Today","top":320,"msgs":[{"me":false,"t":"Class rep, send me the semester attendance list in Excel by 5pm.","time":"09:02"},{"me":false,"t":"Each student's total and percentage, please.","time":"09:03"},{"me":true,"t":"It's 14 pages of signatures 😭","time":"09:20"}]},
+{"t":"tip","h":"One row per student.","b":"Reg number, then name, then one column for every class date. Same order as the signature sheets."},
+{"t":"tip","h":"1 for present.","b":"Type 1 where they signed and leave the cell blank where they didn't. Quick to enter, easy to count."},
+{"t":"tip","h":"COUNT the 1s.","b":"=COUNT(C2:P2) at the end of each row gives every student's total. Drag it down the list."},
+{"t":"tip","h":"Turn the total into a percentage.","b":"Total divided by the number of classes, then Home, %. Every student's attendance in one column."},
+{"t":"tip","h":"Flag anyone below the cut-off.","b":"Conditional Formatting, Less Than, your department's cut-off. They show up red before the lecturer asks."},
+{"t":"cta","bg":"night","h":"The sheet, done.\nKES 5.","b":"Tell Toso the class list and the dates. Get it in Excel, totals and percentages worked out.\nPay with M-Pesa. No card, no monthly bill."}
+]}
