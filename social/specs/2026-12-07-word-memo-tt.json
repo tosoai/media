@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-07-word-memo-tt","size":"story","slides":[
+{"t":"nchat","who":"Boss","avatar":"#2f4a6b","day":"Today","top":320,"msgs":[{"me":false,"t":"Please send a memo to all staff on the December closing dates.","time":"09:12"},{"me":false,"t":"Before 12. I want it out today.","time":"09:12"},{"me":true,"t":"Sure 👍","time":"09:13"},{"me":true,"t":"(what's the memo format again 😅)","time":"09:13"}]},
+{"t":"tip","h":"The heading block.","b":"TO, FROM, DATE, SUBJECT, each on its own line. A two-column table with no borders keeps them lined up."},
+{"t":"tip","h":"The subject says it all.","b":"Subject: Office closed 24 Dec to 2 Jan. Most people only read that line."},
+{"t":"tip","h":"Dates in a small table.","b":"Last working day, closed, reopening. Three rows beat a paragraph."},
+{"t":"tip","h":"Bold one thing only.","b":"The date people must act on. Bold everything and nothing stands out."},
+{"t":"tip","h":"Send it as a PDF.","b":"File, Save As, PDF. It looks the same on every phone."},
+{"t":"cta","bg":"night","h":"Or skip the drafting.\nKES 5.","b":"Tell Toso what the memo needs to say. Get it written and finished in Word, ready to send.\nPay with M-Pesa. No card, no monthly bill."}
+]}

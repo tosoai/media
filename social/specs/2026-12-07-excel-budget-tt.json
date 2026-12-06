@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-07-excel-budget-tt","size":"story","slides":[
+{"t":"ntext","color":"#1f6b45","size":46,"h":"2027 budget\nfor the boss\nby Friday.\n5 Excel\ntricks."},
+{"t":"tip","h":"Lines down, months across.","b":"Each cost or income line gets a row. January to December across the top, a total at the end."},
+{"t":"tip","h":"Last year beside it.","b":"This year's actual in the first column. Now every number has something to compare with."},
+{"t":"tip","h":"SUM, never typed totals.","b":"=SUM(C2:N2) for each row and down each month. Change one figure and everything updates."},
+{"t":"tip","h":"A % change column.","b":"=(O2-B2)/B2, formatted as a percentage. The boss will ask why a line went up."},
+{"t":"tip","h":"Flag the big jumps.","b":"Conditional Formatting, Greater Than, 10%. The lines you'll need to explain show up red."},
+{"t":"cta","bg":"night","h":"Or skip the sheet.\nKES 5.","b":"Tell Toso what the department spends on. Get the budget finished in Excel, totals and changes worked out.\nPay with M-Pesa. No card, no monthly bill."}
+]}

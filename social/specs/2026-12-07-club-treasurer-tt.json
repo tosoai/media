@@ -1,0 +1,9 @@
+{"out":"queue/2026-12-07-club-treasurer-tt","size":"story","slides":[
+{"t":"nchat","who":"Club Chairperson","avatar":"#7a5a3f","day":"Today","top":320,"msgs":[{"me":false,"t":"AGM is on Friday. Treasurer's report please 🙏","time":"18:40"},{"me":false,"t":"Everything we collected and spent this semester.","time":"18:41"},{"me":true,"t":"The receipts are in a Ziploc bag 😭","time":"19:05"}]},
+{"t":"tip","h":"One row per transaction.","b":"Date, what it was, money in, money out. Every receipt and every M-Pesa message gets a row."},
+{"t":"tip","h":"In and out, separate columns.","b":"Never one column with minus signs. Easier to total, easier for members to check."},
+{"t":"tip","h":"A running balance.","b":"=E2+C3-D3 down the balance column. The last figure should match the club's M-Pesa or bank balance."},
+{"t":"tip","h":"SUMIF by category.","b":"Add a category column, then =SUMIF(F:F,\"Transport\",D:D). Members always ask where the money went."},
+{"t":"tip","h":"Number the receipts.","b":"Write the row number on each receipt. Any question at the AGM, you find it in seconds."},
+{"t":"cta","bg":"night","h":"The report, done.\nKES 5.","b":"Tell Toso what came in and what went out. Get the treasurer's report in Excel, totals and balance worked out.\nPay with M-Pesa. No card, no monthly bill."}
+]}
